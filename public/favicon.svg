@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="96" fill="#1a5c2e"/>
+  <rect x="8" y="8" width="496" height="496" rx="88" fill="none" stroke="#2d8a4e" stroke-width="4"/>
+  <!-- Spade -->
+  <g transform="translate(136, 100)">
+    <path d="M60 0C60 0 0 50 0 90C0 115 15 130 35 130C48 130 56 122 60 112C64 122 72 130 85 130C105 130 120 115 120 90C120 50 60 0 60 0Z" fill="white"/>
+    <path d="M60 100L50 150H70L60 100Z" fill="white"/>
+  </g>
+  <!-- Heart -->
+  <g transform="translate(256, 100)">
+    <path d="M60 30C60 30 0 -10 0 40C0 80 60 130 60 130C60 130 120 80 120 40C120 -10 60 30 60 30Z" fill="#ef4444"/>
+  </g>
+  <!-- Diamond -->
+  <g transform="translate(136, 270)">
+    <path d="M60 0L120 70L60 140L0 70Z" fill="#ef4444"/>
+  </g>
+  <!-- Club -->
+  <g transform="translate(256, 280)">
+    <circle cx="60" cy="30" r="32" fill="white"/>
+    <circle cx="30" cy="75" r="32" fill="white"/>
+    <circle cx="90" cy="75" r="32" fill="white"/>
+    <path d="M60 75L50 140H70L60 75Z" fill="white"/>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+modules = ["nodejs-20"]
+  run = "pnpm dev"
+  hidden = [".config", "package-lock.json"]
+
+  [nix]
+  channel = "stable-25_05"
+
+  [deployment]
+  deploymentTarget = "autoscale"
+  build = ["pnpm", "install", "&&", "pnpm", "build"]
+  run = ["pnpm", "serve"]
+
+  [[ports]]
+  localPort = 5173
+  externalPort = 80
+  

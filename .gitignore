@@ -1,0 +1,8 @@
+node_modules/
+  dist/
+  build/
+  .cache/
+  .turbo/
+  *.log
+  .DS_Store
+  
